@@ -2,7 +2,7 @@ DataSiswa = {}
 
 def TambahSiswa(nama, nilai):
     DataSiswa[nama] = nilai
-    print(f'Data siswa dengan nama {nama} berhasil disimpan !')
+    print(f'Data siswa dengan nama {nama} dengan {nilai} berhasil disimpan !')
     print('Terimakasih telah mempercayai kami🙏')
 
 def LihatSemua():
